@@ -50,6 +50,15 @@ header {
   margin-bottom: 3rem;
 }
 
+.logo {
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 0.5rem;
+  filter: drop-shadow(0 0 20px rgba(0, 180, 255, 0.35));
+}
+
 h1 {
   font-size: 3.2rem;
   letter-spacing: 0.04em;
