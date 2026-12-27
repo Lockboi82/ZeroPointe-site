@@ -1,0 +1,142 @@
+:root {
+  --ice: #a8e6ff;
+  --frost: #e0f7ff;
+  --deep: #0a1628;
+  --card: rgba(20, 40, 70, 0.55);
+  --border: rgba(168, 230, 255, 0.3);
+  --text: #e8f4ff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(160deg, #061018 0%, #0d2137 50%, #122a48 100%);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.flake {
+  position: absolute;
+  color: var(--ice);
+  font-size: 0.8rem;
+  opacity: 0.7;
+  animation: fall linear infinite;
+  text-shadow: 0 0 6px var(--ice);
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+h1 {
+  font-size: 3.2rem;
+  letter-spacing: 0.04em;
+  background: linear-gradient(90deg, var(--frost), var(--ice));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(168, 230, 255, 0.3);
+}
+
+.tagline {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: var(--frost);
+}
+
+.hero p {
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.4rem;
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(168, 230, 255, 0.15);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  color: var(--ice);
+  font-size: 1.1rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.status {
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(10, 30, 50, 0.6);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.status a {
+  color: var(--ice);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.status a:hover {
+  border-bottom-color: var(--ice);
+}
+
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
