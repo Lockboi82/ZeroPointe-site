@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZeroPointe — Isolated Home Cybersecurity Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow" id="snow"></div>
+  <div class="container">
+    <header>
+      <h1>ZeroPointe</h1>
+      <p class="tagline">Isolated home cybersecurity lab</p>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h2>Your own air-gapped network for security tools</h2>
+        <p>ZeroPointe runs on a dedicated host with its own router. No uplink to your main network. Full offline authentication, PDF guides, tool launchers, and an in-browser terminal.</p>
+      </section>
+
+      <section class="features">
+        <div class="card">
+          <h3>Local Authentication</h3>
+          <p>Offline session login with password complexity. Tool launchers and terminal require auth.</p>
+        </div>
+        <div class="card">
+          <h3>PDF Guides & Search</h3>
+          <p>Full-text search across Kali tools library PDFs stored locally.</p>
+        </div>
+        <div class="card">
+          <h3>Tool Launchers</h3>
+          <p>One-click start for nmap, Wireshark, Burp Suite, John, Metasploit, Aircrack-ng.</p>
+        </div>
+        <div class="card">
+          <h3>In-Browser Terminal</h3>
+          <p>Interactive bash session over WebSocket after login.</p>
+        </div>
+        <div class="card">
+          <h3>System & Docker</h3>
+          <p>Live metrics, service status, and Docker container controls.</p>
+        </div>
+        <div class="card">
+          <h3>Network Isolation</h3>
+          <p>Dedicated router + isolated segment. Other devices only connect to ZeroPointe.</p>
+        </div>
+      </section>
+
+      <section class="status">
+        <p>The full dashboard runs only on your isolated host. This page is a public overview.</p>
+        <p class="repo"><a href="https://github.com/Lockboi82/ZeroPointe" target="_blank" rel="noopener">Private source repository</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>ZeroPointe · Home cybersecurity lab · 2026</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
